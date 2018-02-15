@@ -1,6 +1,6 @@
 Welcome to the Tute wiki!
 
-![Screenshot](https://drive.google.com/file/d/1OlrHBccyxE0lDYmU_Uk2i_Emxiz_slRd/view?usp=sharing)
+![Screenshot](https://drive.google.com/file/d/1OlrHBccyxE0lDYmU_Uk2i_Emxiz_slRd/view)
 
 Tute <= [mytetra_webengine](https://github.com/beimprovised/mytetra_webengine) (mytetra webengine == MyTetra WebEngine) <= [MyTetra](https://github.com/xintrea/mytetra_dev)
 
