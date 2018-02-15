@@ -1,6 +1,6 @@
 Welcome to the Tute wiki!
 
-Tute <= mytetra_webengine == mytetra webengine == MyTetra WebEngine
+Tute <= [mytetra_webengine](https://github.com/beimprovised/mytetra_webengine) (mytetra webengine == MyTetra WebEngine) <= [MyTetra](https://github.com/xintrea/mytetra_dev)
 
 Tree style sidebar? Vertical tabs? A full stack web browser or a knowledge management system with an embedded browser?
 
