@@ -11,6 +11,7 @@ A knowledge management and sharing system equipped with an embedded web browser 
 Wish list:
 
 Real-time collaborative editing functions.
+
 Blockchain based applications.
 
 If you need new functions, feel free to contact me: hughvonyoung@gmail.com
