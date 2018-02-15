@@ -14,5 +14,3 @@ Real-time collaborative editing functions.
 Blockchain based applications.
 
 If you need new functions, feel free to contact me: hughvonyoung@gmail.com
-
-[Screenshot](https://drive.google.com/file/d/1OlrHBccyxE0lDYmU_Uk2i_Emxiz_slRd/view?usp=sharing)
